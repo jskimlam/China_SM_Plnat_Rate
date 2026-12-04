@@ -1,8 +1,8 @@
 {
-  "w_prev": "11/20",
-  "w_cur": "11/27",
-  "prev_date": "2026-11-20",
-  "cur_date": "2026-11-27",
+  "w_prev": "11/27",
+  "w_cur": "12/04",
+  "prev_date": "2026-11-27",
+  "cur_date": "2026-12-04",
   "rows": [
     {
       "id": "吉林石化-1",
@@ -98,9 +98,9 @@
       "company_cn": "恒力石化",
       "company_en": "Hengli Petrochemical",
       "capa": 720000,
-      "rate_prev": 0.8,
+      "rate_prev": 1,
       "rate_cur": 1,
-      "status_prev": "경제적 사유로 감산",
+      "status_prev": "정상 생산 회복",
       "status_cur": "정상 생산 회복"
     },
     {
@@ -156,7 +156,7 @@
       "rate_prev": 0,
       "rate_cur": 0,
       "status_prev": "7월 19일 가동 중단, 재가동 계획 없음",
-      "status_cur": "7월 19일 가동 중단, 재가동 계획 없음"
+      "status_cur": "7월 19일 가동 중단, 12월 15일 재가동 계획"
     },
     {
       "id": "陕西延长-1",
@@ -165,9 +165,9 @@
       "company_en": "Shaanxi Yanchang Petroleum",
       "capa": 120000,
       "rate_prev": 0,
-      "rate_cur": 0,
-      "status_prev": "가동을 중단하고 설비 조정, 11월 말 재가동 예상",
-      "status_cur": "가동을 중단하고 설비 조정, 12월 초 예상"
+      "rate_cur": 0.6,
+      "status_prev": "가동을 중단하고 설비 조정, 12월 초 예상",
+      "status_cur": "가동 중단 후 설비 조정, 12월 초 재가동"
     },
     {
       "id": "天津大沽-1",
@@ -208,7 +208,7 @@
       "company_cn": "河北盛腾",
       "company_en": "Hebei Shengteng",
       "capa": 80000,
-      "rate_prev": 0.4,
+      "rate_prev": 0.7,
       "rate_cur": 0.7,
       "status_prev": "9월 말 가동 중단, 11월 17일 재가동",
       "status_cur": "9월 말 가동 중단, 11월 17일 재가동"
@@ -296,10 +296,10 @@
       "company_cn": "淄博峻辰",
       "company_en": "Zibo Junchen Chemical",
       "capa": 500000,
-      "rate_prev": 0.7,
+      "rate_prev": 0.8,
       "rate_cur": 0.8,
-      "status_prev": "저부하 생산",
-      "status_cur": "부하율 소폭 상향"
+      "status_prev": "부하율 소폭 상향",
+      "status_cur": "정상 생산"
     },
     {
       "id": "京博石化-1",
@@ -386,7 +386,7 @@
       "capa": 350000,
       "rate_prev": 0.7,
       "rate_cur": 0.7,
-      "status_prev": "감산",
+      "status_prev": "12월 말부터 45일간 보수 계획",
       "status_cur": "12월 말부터 45일간 보수 계획"
     },
     {
@@ -473,9 +473,9 @@
       "company_en": "Zhejiang Petrochemical (Rongsheng) #1",
       "capa": 600000,
       "rate_prev": 0.9,
-      "rate_cur": 0.9,
+      "rate_cur": 0.7,
       "status_prev": "부하율 소폭 상향",
-      "status_cur": "부하율 소폭 상향"
+      "status_cur": "상류 설비 고장으로 부하율 소폭 하향"
     },
     {
       "id": "浙石化2#-1",
@@ -484,9 +484,9 @@
       "company_en": "Zhejiang Petrochemical (Rongsheng) #2",
       "capa": 600000,
       "rate_prev": 0.9,
-      "rate_cur": 0.9,
+      "rate_cur": 0.7,
       "status_prev": "부하율 소폭 상향",
-      "status_cur": "부하율 소폭 상향"
+      "status_cur": "상류 설비 고장으로 부하율 소폭 하향"
     },
     {
       "id": "浙石化3#-1",
@@ -495,9 +495,9 @@
       "company_en": "Zhejiang Petrochemical (Rongsheng) #3",
       "capa": 600000,
       "rate_prev": 0.9,
-      "rate_cur": 0.9,
+      "rate_cur": 0.7,
       "status_prev": "부하율 소폭 상향",
-      "status_cur": "부하율 소폭 상향"
+      "status_cur": "상류 설비 고장으로 부하율 소폭 하향"
     },
     {
       "id": "浙石化4#-1",
@@ -518,8 +518,8 @@
       "capa": 600000,
       "rate_prev": 0,
       "rate_cur": 0,
-      "status_prev": "9월 21일 가동 중단, 12월 재가동 계획",
-      "status_cur": "9월 21일 가동 중단, 재가동 진행 중"
+      "status_prev": "9월 21일 가동 중단, 재가동 진행 중",
+      "status_cur": "9월 21일 가동 중단, 곧 제품 생산 예정"
     },
     {
       "id": "江苏虹威-1",
@@ -561,9 +561,9 @@
       "company_en": "Xinyang Chemical #1",
       "capa": 350000,
       "rate_prev": 0,
-      "rate_cur": 0,
-      "status_prev": "9월 22일부터 가동 중단, 11월 중하순 재가동 예상",
-      "status_cur": "9월 22일부터 가동 중단, 11월 30일 재가동 예상"
+      "rate_cur": 1,
+      "status_prev": "9월 22일부터 가동 중단, 11월 30일 재가동 예상",
+      "status_cur": "9월 22일부터 가동 중단, 11월 29일경 재가동"
     },
     {
       "id": "新阳2#-1",
@@ -593,9 +593,9 @@
       "company_cn": "新浦化学",
       "company_en": "Xinpu Chemical",
       "capa": 320000,
-      "rate_prev": 0.7,
+      "rate_prev": 1,
       "rate_cur": 1,
-      "status_prev": "저부하 생산",
+      "status_prev": "가동 부하 상향",
       "status_cur": "가동 부하 상향"
     },
     {
@@ -627,7 +627,7 @@
       "company_en": "Sinochem Quanzhou",
       "capa": 450000,
       "rate_prev": 0.7,
-      "rate_cur": 0.7,
+      "rate_cur": 0.5,
       "status_prev": "부하를 낮춰 정비",
       "status_cur": "부하를 낮춰 정비"
     },
@@ -648,8 +648,8 @@
       "company_cn": "中海壳牌1#",
       "company_en": "CNOOC Shell Petrochemical (CSPC) #1",
       "capa": 700000,
-      "rate_prev": 0.85,
-      "rate_cur": 0.8,
+      "rate_prev": 0.8,
+      "rate_cur": 1,
       "status_prev": "정상 생산",
       "status_cur": "정상 생산"
     },
@@ -659,8 +659,8 @@
       "company_cn": "中海壳牌2#",
       "company_en": "CNOOC Shell Petrochemical (CSPC) #2",
       "capa": 720000,
-      "rate_prev": 0.85,
-      "rate_cur": 0.8,
+      "rate_prev": 0.8,
+      "rate_cur": 1,
       "status_prev": "정상 생산",
       "status_cur": "정상 생산"
     },
@@ -684,7 +684,7 @@
       "rate_prev": 0,
       "rate_cur": 0,
       "status_prev": "2023년 5월 15일 가동 중단, 재가동 미정",
-      "status_cur": "2023년 5월 15일 가동 중단, 재가동 미정"
+      "status_cur": "12월 10일부터 20일간 보수 계획"
     },
     {
       "id": "新华粤-1",
@@ -693,7 +693,7 @@
       "company_en": "Xinhuayue Petrochemical",
       "capa": 30000,
       "rate_prev": 0.7,
-      "rate_cur": 0.7,
+      "rate_cur": 0.75,
       "status_prev": "정상 생산",
       "status_cur": "정상 생산"
     },
